@@ -117,8 +117,7 @@ export const navItems = [
   {
     id: "oCd8kLm4Nx",
     title: "OpenCode",
-    description:
-      "Open-source AI coding agent for terminal, IDE, and desktop",
+    description: "Open-source AI coding agent for terminal, IDE, and desktop",
     url: "https://opencode.ai/",
     category: "AI",
     icon: "https://opencode.ai/favicon.ico",
@@ -199,9 +198,9 @@ export const navItems = [
     id: "cLc9kMn2Px",
     title: "CloudClone",
     description: "Cloud hosting and VPS services",
-    url: "https://cloudclone.com",
+    url: "https://cloudcone.com",
     category: "CloudPlatform",
-    icon: "https://icons.duckduckgo.com/ip3/cloudclone.com.ico",
+    icon: "https://cloudcone.com/wp-content/uploads/2017/06/cropped-logo-2-32x32.png",
   },
   {
     id: "OlBkkfcde",
@@ -343,7 +342,8 @@ export const navItems = [
   {
     id: "gTw9kLm4Ap",
     title: "Gateway API",
-    description: "Kubernetes API for ingress, load balancing, and service routing",
+    description:
+      "Kubernetes API for ingress, load balancing, and service routing",
     url: "https://gateway-api.sigs.k8s.io/",
     category: "CNCF",
     icon: "https://gateway-api.sigs.k8s.io/images/k8s-favicon.png",
@@ -400,7 +400,8 @@ export const navItems = [
   {
     id: "bYp9kLm3Px",
     title: "BiyaPay",
-    description: "Multi-asset wallet for crypto exchange and cross-border payments",
+    description:
+      "Multi-asset wallet for crypto exchange and cross-border payments",
     url: "https://www.biyapay.com/en",
     category: "Finance",
     icon: "https://www.biyapay.com/favicon.ico",
@@ -443,7 +444,8 @@ export const navItems = [
   {
     id: "kRk9kLm2Px",
     title: "Kraken Pro",
-    description: "Advanced cryptocurrency trading platform for spot and futures",
+    description:
+      "Advanced cryptocurrency trading platform for spot and futures",
     url: "https://pro.kraken.com/",
     category: "Finance",
     icon: "https://pro.kraken.com/favicon.ico",
@@ -1079,7 +1081,8 @@ export const navItems = [
   {
     id: "aGw9kLm7Mx",
     title: "安格超市",
-    description: "Curated discounts for VPS, proxy services, residential IPs, and AI APIs",
+    description:
+      "Curated discounts for VPS, proxy services, residential IPs, and AI APIs",
     url: "https://blog.angeworld.cc/market",
     category: "ScienceSurf",
     icon: "https://blog.angeworld.cc/favicon.svg",
