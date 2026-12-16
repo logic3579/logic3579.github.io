@@ -9,6 +9,8 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   ignoreDeadLinks: true,
+  // Agent guidance, not site pages
+  srcExclude: ['**/AGENTS.md'],
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logic-site.svg' }],
