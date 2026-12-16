@@ -789,6 +789,14 @@ export const navItems = [
     icon: "https://github.com/favicon.ico",
   },
   {
+    id: "cT8pWd4Rk",
+    title: "Cat Password",
+    description: "Free local password generator, runs in the browser",
+    url: "https://www.catpassword.com/",
+    category: "OnlineTools",
+    icon: "https://www.catpassword.com/icon.png",
+  },
+  {
     id: "s1oLT6Q7J",
     title: "Diffchecker",
     description:
@@ -968,6 +976,14 @@ export const navItems = [
     url: "https://www.avast.com/zh-cn/random-password-generator",
     category: "OnlineTools",
     icon: "https://www.avast.com/favicon.ico",
+  },
+  {
+    id: "m1O1vQ7xZ",
+    title: "101Movies",
+    description: "Minimalist dark-mode movie streaming web app",
+    url: "https://101movies.cc/",
+    category: "Others",
+    icon: "https://101movies.cc/favicon.svg",
   },
   {
     id: "GisVUoBW9",
