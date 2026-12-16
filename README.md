@@ -24,7 +24,8 @@ Patch versions of Vue and Vite follow VitePress and the lockfile; they may chang
 
 - Site config: `docs/.vitepress/config.mts`
 - Source docs: Markdown under `docs/`
-- Some content comes from Git submodules (see below)
+- Knowledge base: `docs/gitbook/` (in-repo; sidebar generated from `SUMMARY.md` via `python3 scripts/sync-gitbook-sidebar.py`)
+- Profile: `docs/about/` is a Git submodule (see below)
 
 ## Local development
 
@@ -48,27 +49,20 @@ bun add -d vitepress
 bunx vitepress init
 ```
 
-## Git submodules
+## Git submodule (`docs/about`)
 
 ```bash
-# Add submodules
-git submodule add https://github.com/logic3579/logic3579.git docs/about
-git submodule add https://github.com/logic3579/gitbook.git docs/gitbook
-git add -A
-git commit -m "Add submodule-repo as a submodule"
-git push origin main
+# Clone with the submodule
+git clone --recurse-submodules https://github.com/logic3579/logic3579.github.io
 
 # Status
 git submodule status
 
-# Update submodules
-git submodule update --remote [docs/gitbook]
-git add -A
-git commit -m "Update submodule xxx"
+# Update before pushing
+git submodule update --remote docs/about
+git add docs/about
+git commit -m "chore: bump about submodule"
 git push origin main
-
-# Clone with submodules
-git clone --recurse-submodules https://github.com/logic3579/logic3579.github.io
 ```
 
 ## Links

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Regenerate docs/.vitepress/data/gitbook.ts from docs/gitbook/SUMMARY.md
-so the VitePress sidebar always matches the gitbook submodule structure.
+so the VitePress sidebar always matches the docs/gitbook structure.
 
 Uses SUMMARY.md for structure, order, and display titles. Resolves each
 path to the actual file on disk so that renames (e.g. to kebab-case) are

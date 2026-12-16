@@ -1,0 +1,33 @@
+# Env
+*~
+.env
+.local
+tmp.md
+tmp/
+
+# IDE
+.idea/
+.vscode/
+
+# OSX
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+
+# Node.js
+node_modules/
+
+# GitBook
+_book/
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/plugins/Claudian/data.json
+
+# Local image staging (images are hosted on Cloudflare R2; see AGENTS.md)
+attachements/
+**/attachements/
